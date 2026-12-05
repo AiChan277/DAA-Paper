@@ -496,7 +496,7 @@ Angka di bawah berasal dari run yang tercatat di [`src/results/environment.txt`]
 
 | Nama | NIM |
 |---|---|
-| XXX | L0125XXX |
+| Muhammad Haidar Ramzy | L0125109|
 | Lazuardi Akbar Imani | L0125105 |
 | XXX | L0125XXX |
 
