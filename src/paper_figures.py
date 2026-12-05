@@ -20,7 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from transit_graph import TransitGraph  # noqa: E402
 
-ROOT = os.path.dirname(HERE)
+ROOT = HERE                      # data/, results/ and figures/ live next to this script (src/)
 RES, FIG = os.path.join(ROOT, "results"), os.path.join(ROOT, "figures")
 plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "FreeSerif", "DejaVu Serif"],
                      "font.size": 8})

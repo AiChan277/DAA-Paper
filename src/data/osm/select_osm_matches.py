@@ -2,7 +2,7 @@
 select_osm_matches.py
 ---------------------
 Chooses, for every stop, the OpenStreetMap feature returned by Nominatim
-(raw/*.jsonl, produced by geocode_nominatim.ps1) that best matches the stop:
+(raw/*.jsonl, produced by geocode_pass*.ps1) that best matches the stop:
 the feature name must contain the stop name (abbreviations such as SMPN or RS
 expanded), the feature must be a bus stop, station or named landmark (not a
 village area or a street), and it must lie within 3.5 km of the stop's rough

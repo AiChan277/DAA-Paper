@@ -6,7 +6,7 @@ reference) on 15 Surakarta route scenarios and writes every table used in
 Section IV of the paper.
 
 Usage (from the repository root):
-    python src/benchmark.py            # full run, writes results/ and figures/
+    python src/benchmark.py            # full run, writes src/results/ and src/figures/
     python src/benchmark.py --reps 50  # quicker run with fewer timing repetitions
 """
 import argparse
@@ -25,7 +25,7 @@ sys.path.insert(0, HERE)
 from transit_graph import TransitGraph            # noqa: E402
 from algorithms import bfs, dfs, branch_and_bound, dijkstra   # noqa: E402
 
-ROOT = os.path.dirname(HERE)
+ROOT = HERE                      # data/, results/ and figures/ live next to this script (src/)
 DATA = os.path.join(ROOT, "data")
 RESULTS = os.path.join(ROOT, "results")
 FIGURES = os.path.join(ROOT, "figures")
